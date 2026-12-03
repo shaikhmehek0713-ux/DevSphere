@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101016" />
+  <title>Your developer workspace | DevSphere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="DevSphere home">
+        <span class="brand-mark">d<span>.</span></span>
+        <span>devsphere</span>
+      </a>
+
+      <div class="workspace-switcher">
+        <div class="workspace-avatar">AM</div>
+        <div class="workspace-copy"><strong>Alex Morgan</strong><small>Personal workspace</small></div>
+        <span class="chevron">⌄</span>
+      </div>
+
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#dashboard"><span class="nav-icon">▦</span> Dashboard</a>
+        <a class="nav-item" href="#projects"><span class="nav-icon">◇</span> My projects <span class="nav-count">3</span></a>
+        <a class="nav-item" href="#discover"><span class="nav-icon">⌕</span> Discover developers</a>
+        <a class="nav-item" href="#opportunities"><span class="nav-icon">✳</span> Opportunities</a>
+        <a class="nav-item" href="#messages"><span class="nav-icon">▤</span> Messages <span class="unread-dot"></span></a>
+      </nav>
+
+      <div class="nav-label second-label">PERSONAL</div>
+      <nav class="main-nav">
+        <a class="nav-item" href="#profile"><span class="nav-icon">◎</span> My profile</a>
+        <a class="nav-item" href="#settings"><span class="nav-icon">⚙</span> Settings</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <div class="upgrade-spark">✦</div>
+          <strong>Better, together.</strong>
+          <p>Your next great idea deserves a great team.</p>
+          <a href="#discover">Find your people <span>↗</span></a>
+        </div>
+        <div class="sidebar-user">
+          <div class="avatar avatar-purple">AM</div>
+          <div><strong>Alex Morgan</strong><small>Free workspace</small></div>
+          <button class="more-button" aria-label="More account options">···</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong>Dashboard</strong></div>
+        <div class="top-actions">
+          <span class="demo-badge"><i></i> LOCAL DEMO</span>
+          <button class="icon-button" aria-label="Notifications" title="Notifications">♧<b></b></button>
+          <div class="avatar avatar-purple top-avatar">AM</div>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> LET’S BUILD SOMETHING GREAT</div>
+            <h1>Welcome back, Alex<span class="period">.</span></h1>
+            <p class="subheading">Here’s what’s happening in your corner of DevSphere.</p>
+          </div>
+          <button class="primary-button" id="createProject"><span>＋</span> Create project</button>
+        </section>
+
+        <section class="stats-grid" aria-label="Workspace statistics">
+          <article class="stat-card">
+            <div class="stat-top"><span>My projects</span><span class="stat-icon lavender">◇</span></div>
+            <div class="stat-bottom"><strong>03</strong><span>Ideas taking shape</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Active collaborations</span><span class="stat-icon green">↗</span></div>
+            <div class="stat-bottom"><strong>01</strong><span>Better, together</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Pending requests</span><span class="stat-icon amber">◷</span></div>
+            <div class="stat-bottom"><strong id="pendingCount">02</strong><span>New possibilities</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Connections</span><span class="stat-icon blue">⌘</span></div>
+            <div class="stat-bottom"><strong>03</strong><span>Your growing network</span></div>
+          </article>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="panel projects-panel" id="projects">
+            <div class="section-heading">
+              <div><h2>My projects <span class="heading-count">3</span></h2><p>Things you’re bringing to life.</p></div>
+              <a class="text-link" href="#projects">View all <span>↗</span></a>
+            </div>
+            <div class="project-list">
+              <article class="project-row">
+                <div class="project-symbol symbol-orbit">◉</div>
+                <div class="project-info"><h3>Orbit <span class="project-tag">AI Workspace</span></h3><p>React <i></i> TypeScript <i></i> OpenAI</p></div>
+                <div class="project-status"><span class="status-dot"></span> Recruiting</div>
+                <div class="team-stack"><span class="mini-avatar mini-blue">DK</span><span class="mini-avatar mini-pink">SR</span><span class="mini-avatar mini-purple">AM</span></div>
+                <button class="row-arrow" aria-label="Open Orbit project">↗</button>
+              </article>
+              <article class="project-row">
+                <div class="project-symbol symbol-flow">⌘</div>
+                <div class="project-info"><h3>DevFlow</h3><p>Next.js <i></i> TypeScript <i></i> Prisma</p></div>
+                <div class="project-status"><span class="status-dot"></span> Recruiting</div>
+                <div class="team-stack"><span class="mini-avatar mini-purple">AM</span><span class="mini-avatar mini-green">EW</span></div>
+                <button class="row-arrow" aria-label="Open DevFlow project">↗</button>
+              </article>
+              <article class="project-row">
+                <div class="project-symbol symbol-stack">▥</div>
+                <div class="project-info"><h3>StackWatch</h3><p>Go <i></i> Docker <i></i> PostgreSQL</p></div>
+                <div class="project-status"><span class="status-dot"></span> Recruiting</div>
+                <div class="team-stack"><span class="mini-avatar mini-purple">AM</span><span class="mini-avatar mini-blue">SR</span></div>
+                <button class="row-arrow" aria-label="Open StackWatch project">↗</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel requests-panel">
+            <div class="section-heading">
+              <div><h2>Collaboration requests</h2><p>Good people want to build with you.</p></div>
+              <button class="more-button" aria-label="More request options">···</button>
+            </div>
+            <div class="request-tabs"><button class="tab active">Incoming <span>2</span></button><button class="tab">Outgoing <span>1</span></button></div>
+            <div class="request-list" id="requestList">
+              <article class="request-item" data-request="sarah">
+                <div class="avatar avatar-pink">SC</div>
+                <div class="request-body">
+                  <div class="request-title"><strong>Sarah Chen</strong><span class="pending-label">Pending</span></div>
+                  <p>Wants to join <b>DevFlow</b></p>
+                  <blockquote>“I would love to help build the frontend. I have experience with accessible React interfaces and design systems.”</blockquote>
+                  <div class="request-actions"><button class="accept-button">Accept request</button><button class="decline-button">Decline</button></div>
+                </div>
+              </article>
+              <article class="request-item" data-request="noah">
+                <div class="avatar avatar-blue">NW</div>
+                <div class="request-body">
+                  <div class="request-title"><strong>Noah Williams</strong><span class="pending-label">Pending</span></div>
+                  <p>Wants to join <b>StackWatch</b></p>
+                  <blockquote>“The observability space is close to my heart. I can contribute to the Go services and Docker setup.”</blockquote>
+                  <div class="request-actions"><button class="accept-button">Accept request</button><button class="decline-button">Decline</button></div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel activity-panel">
+            <div class="section-heading">
+              <div><h2>Recent activity</h2><p>The latest from your workspace.</p></div>
+              <a class="text-link" href="#activity">View all <span>↗</span></a>
+            </div>
+            <div class="activity-list">
+              <div class="activity-item"><div class="activity-icon pink-icon">↗</div><div><strong>Sarah wants to collaborate</strong><p>New request to join your DevFlow project.</p><small>Just now</small></div></div>
+              <div class="activity-item"><div class="activity-icon green-icon">✓</div><div><strong>You’re part of Orbit</strong><p>David accepted your collaboration request.</p><small>2 hours ago</small></div></div>
+              <div class="activity-item"><div class="activity-icon blue-icon">✉</div><div><strong>A new message from Sarah</strong><p>“Are you free to chat about the roadmap?”</p><small>4 hours ago</small></div></div>
+              <div class="activity-item"><div class="activity-icon violet-icon">✦</div><div><strong>Your project is published</strong><p>DevFlow is ready for new collaborators.</p><small>6 hours ago</small></div></div>
+            </div>
+          </section>
+
+          <section class="panel people-panel" id="discover">
+            <div class="section-heading">
+              <div><h2>People you’d build with</h2><p>A few thoughtful connections for your next big idea.</p></div>
+              <a class="text-link" href="#discover">Discover developers <span>↗</span></a>
+            </div>
+            <div class="people-grid">
+              <article class="person-card">
+                <div class="person-top"><div class="avatar avatar-pink large-avatar">SC</div><span class="availability"><i></i> Open to collaborate</span></div>
+                <h3>Sarah Chen</h3><div class="person-role">Frontend Developer</div>
+                <p>Crafting accessible experiences with a little personality. Currently exploring the intersection of design and code.</p>
+                <div class="skill-list"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span></div>
+                <div class="person-meta">Toronto <span>·</span> Mid-level</div>
+                <div class="person-actions"><button class="outline-button">View profile</button><button class="connect-button">Connect</button></div>
+              </article>
+              <article class="person-card">
+                <div class="person-top"><div class="avatar avatar-green large-avatar">AP</div><span class="availability"><i></i> Open to collaborate</span></div>
+                <h3>Arjun Patel</h3><div class="person-role">Java Backend Developer</div>
+                <p>Turning complicated problems into reliable APIs. Passionate about clean architecture and scalable systems.</p>
+                <div class="skill-list"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
+                <div class="person-meta">Bengaluru <span>·</span> Junior</div>
+                <div class="person-actions"><button class="outline-button">View profile</button><button class="connected-button">✓ Connected</button></div>
+              </article>
+              <article class="person-card">
+                <div class="person-top"><div class="avatar avatar-blue large-avatar">EW</div><span class="availability"><i></i> Open to collaborate</span></div>
+                <h3>Emma Wilson</h3><div class="person-role">UI/UX Designer</div>
+                <p>Making complex products feel simple. I love working with ambitious teams on human-centered experiences.</p>
+                <div class="skill-list"><span>Figma</span><span>UI/UX</span><span>Design Systems</span></div>
+                <div class="person-meta">London <span>·</span> Senior</div>
+                <div class="person-actions"><button class="outline-button">View profile</button><button class="connected-button">✓ Connected</button></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel recommended-panel" id="opportunities">
+            <div class="section-heading">
+              <div><h2>Projects for your stack</h2><p>Interesting ideas looking for your skills.</p></div>
+              <a class="text-link" href="#opportunities">Explore projects <span>↗</span></a>
+            </div>
+            <div class="recommended-grid">
+              <article class="recommended-card">
+                <div class="recommended-top"><span class="open-role">● Looking for collaborators</span><span class="tiny-arrow">↗</span></div>
+                <h3>Orbit — AI Workspace</h3>
+                <p>A calmer place to think, plan, and create. An AI-powered workspace that connects your notes, tasks, and ideas.</p>
+                <div class="skill-list"><span>React</span><span>TypeScript</span><span>OpenAI</span></div>
+                <div class="recommended-footer"><div class="owner"><span class="mini-avatar mini-blue">DK</span><b>David Kim</b></div><span>1 open role</span></div>
+                <button class="view-project">View project <span>→</span></button>
+              </article>
+              <article class="recommended-card">
+                <div class="recommended-top"><span class="open-role">● Looking for collaborators</span><span class="tiny-arrow">↗</span></div>
+                <h3>GreenCart</h3>
+                <p>Making sustainable shopping effortless. A community-powered marketplace for conscious consumers and local makers.</p>
+                <div class="skill-list"><span>React</span><span>Spring Boot</span><span>MySQL</span></div>
+                <div class="recommended-footer"><div class="owner"><span class="mini-avatar mini-green">AP</span><b>Arjun Patel</b></div><span>3 open roles</span></div>
+                <button class="view-project">View project <span>→</span></button>
+              </article>
+              <article class="recommended-card">
+                <div class="recommended-top"><span class="in-progress">● In progress</span><span class="tiny-arrow">↗</span></div>
+                <h3>CodeTogether</h3>
+                <p>A collaborative code editor built for pair programming, with shared sessions and a beautiful distraction-free editor.</p>
+                <div class="skill-list"><span>React</span><span>WebSockets</span><span>Go</span></div>
+                <div class="recommended-footer"><div class="owner"><span class="mini-avatar mini-blue">NW</span><b>Noah Williams</b></div><span>0 open roles</span></div>
+                <button class="view-project">View project <span>→</span></button>
+              </article>
+            </div>
+          </section>
+        </div>
+        <footer class="page-footer"><span>© 2026 DevSphere</span><span>Built for the builders. <b>✦</b></span><span>Local demonstration · No live service</span></footer>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="eyebrow"><span class="eyebrow-line"></span> NEW IDEA, NEW POSSIBILITY</div>
+      <h2 id="modalTitle">Create a project</h2>
+      <p>Give your next big idea a place to start.</p>
+      <form id="projectForm">
+        <label>Project name<input id="projectName" required maxlength="48" placeholder="e.g. Project Atlas"></label>
+        <label>Short description<textarea id="projectDescription" required maxlength="160" rows="3" placeholder="What are you building?"></textarea></label>
+        <label>Technologies<input id="projectTech" required placeholder="React, Java, MySQL"></label>
+        <div class="modal-actions"><button type="button" class="outline-button" id="cancelCreate">Cancel</button><button type="submit" class="primary-button">Create project <span>→</span></button></div>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
